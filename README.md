@@ -190,7 +190,7 @@ Input `ones(1, N, 'single')`, `N = 800` (16 s). Expected: output rises from 0 to
 
 ## About
 
-Developed as coursework for *Systems Theory 2* — Automation and Applied Informatics, Technical University of Cluj-Napoca (UTCN).
+Developed as coursework for *Systems Theory 2* — Automation and Applied Informatics, Technical University of Cluj-Napoca (TUC-N).
 
 Author: **Tudor-Mihai Chereches** · [GitHub](https://github.com/chereches-tudor-30126) · [LinkedIn](linkedin.com/in/tudor-mihai-chereches)
 
